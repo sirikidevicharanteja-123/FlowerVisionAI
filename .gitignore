@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+dist/
+build/
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Notebook and editor artifacts
+.ipynb_checkpoints/
+.vscode/
+*.swp
+*.tmp
+
+# Data and generated model artifacts
+data/_tfds_eval/
+data/tfds/
+*.tfrecord*
+models/*.keras
+models/*.h5
+models/*.weights.h5
+!models/.gitkeep
+
+# OS files
+Thumbs.db
+.DS_Store
